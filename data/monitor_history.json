@@ -1,110 +1,5 @@
 [
   {
-    "timestamp_iso": "2026-12-18T00:01:29-0600",
-    "timestamp_display": "18 December 2026 at 12:01 AM",
-    "wind_dir": 294,
-    "wind_speed_mph": 5.2,
-    "temperature_f": 32.0,
-    "risk_score": 0,
-    "risk_level": "Low",
-    "eta_minutes": null,
-    "sensors": [
-      {
-        "name": "Progressive Community Church",
-        "pm25": 73.1,
-        "dist_mi": 19.1
-      },
-      {
-        "name": "Canalport",
-        "pm25": 29.4,
-        "dist_mi": 12.4
-      },
-      {
-        "name": "Bug",
-        "pm25": 5.6,
-        "dist_mi": 6.9
-      },
-      {
-        "name": "Rooster",
-        "pm25": 25.4,
-        "dist_mi": 5.4
-      },
-      {
-        "name": "Purple-HP-1",
-        "pm25": 16.7,
-        "dist_mi": 0.1
-      }
-    ],
-    "forecast": [
-      {
-        "time": "2026-12-18T00:00",
-        "wind_dir": 294,
-        "wind_speed_mph": 5.2
-      },
-      {
-        "time": "2026-12-18T01:00",
-        "wind_dir": 279,
-        "wind_speed_mph": 5.1
-      },
-      {
-        "time": "2026-12-18T02:00",
-        "wind_dir": 286,
-        "wind_speed_mph": 5.2
-      },
-      {
-        "time": "2026-12-18T03:00",
-        "wind_dir": 301,
-        "wind_speed_mph": 5.4
-      },
-      {
-        "time": "2026-12-18T04:00",
-        "wind_dir": 320,
-        "wind_speed_mph": 5.5
-      },
-      {
-        "time": "2026-12-18T05:00",
-        "wind_dir": 295,
-        "wind_speed_mph": 5.0
-      },
-      {
-        "time": "2026-12-18T06:00",
-        "wind_dir": 288,
-        "wind_speed_mph": 5.5
-      },
-      {
-        "time": "2026-12-18T07:00",
-        "wind_dir": 296,
-        "wind_speed_mph": 7.1
-      },
-      {
-        "time": "2026-12-18T08:00",
-        "wind_dir": 318,
-        "wind_speed_mph": 8.4
-      },
-      {
-        "time": "2026-12-18T09:00",
-        "wind_dir": 327,
-        "wind_speed_mph": 9.9
-      },
-      {
-        "time": "2026-12-18T10:00",
-        "wind_dir": 314,
-        "wind_speed_mph": 9.1
-      },
-      {
-        "time": "2026-12-18T11:00",
-        "wind_dir": 302,
-        "wind_speed_mph": 8.2
-      }
-    ],
-    "forecast_outlook": {
-      "has_se_forecast": false,
-      "se_hours": 0,
-      "first_se_hour": null,
-      "summary": "No SE winds forecast in the next 12 hours."
-    }
-  },
-  {
     "timestamp_iso": "2026-12-18T07:30:12-0600",
     "timestamp_display": "18 December 2026 at 07:30 AM",
     "wind_dir": 305,
@@ -5030,6 +4925,111 @@
         "time": "2026-12-29T16:00",
         "wind_dir": 342,
         "wind_speed_mph": 8.8
+      }
+    ],
+    "forecast_outlook": {
+      "has_se_forecast": false,
+      "se_hours": 0,
+      "first_se_hour": null,
+      "summary": "No SE winds forecast in the next 12 hours."
+    }
+  },
+  {
+    "timestamp_iso": "2026-12-29T13:24:40-0600",
+    "timestamp_display": "29 December 2026 at 01:24 PM",
+    "wind_dir": 354,
+    "wind_speed_mph": 9.4,
+    "temperature_f": 40.3,
+    "risk_score": 0,
+    "risk_level": "Low",
+    "eta_minutes": null,
+    "sensors": [
+      {
+        "name": "Progressive Community Church",
+        "pm25": 9.5,
+        "dist_mi": 19.1
+      },
+      {
+        "name": "Canalport",
+        "pm25": 8.8,
+        "dist_mi": 12.4
+      },
+      {
+        "name": "Bug",
+        "pm25": 5.6,
+        "dist_mi": 6.9
+      },
+      {
+        "name": "Rooster",
+        "pm25": 14.4,
+        "dist_mi": 5.4
+      },
+      {
+        "name": "Purple-HP-1",
+        "pm25": 8.8,
+        "dist_mi": 0.1
+      }
+    ],
+    "forecast": [
+      {
+        "time": "2026-12-29T13:00",
+        "wind_dir": 2,
+        "wind_speed_mph": 9.0
+      },
+      {
+        "time": "2026-12-29T14:00",
+        "wind_dir": 354,
+        "wind_speed_mph": 9.6
+      },
+      {
+        "time": "2026-12-29T15:00",
+        "wind_dir": 349,
+        "wind_speed_mph": 10.5
+      },
+      {
+        "time": "2026-12-29T16:00",
+        "wind_dir": 349,
+        "wind_speed_mph": 9.6
+      },
+      {
+        "time": "2026-12-29T17:00",
+        "wind_dir": 356,
+        "wind_speed_mph": 8.6
+      },
+      {
+        "time": "2026-12-29T18:00",
+        "wind_dir": 323,
+        "wind_speed_mph": 8.5
+      },
+      {
+        "time": "2026-12-29T19:00",
+        "wind_dir": 327,
+        "wind_speed_mph": 9.2
+      },
+      {
+        "time": "2026-12-29T20:00",
+        "wind_dir": 327,
+        "wind_speed_mph": 9.9
+      },
+      {
+        "time": "2026-12-29T21:00",
+        "wind_dir": 332,
+        "wind_speed_mph": 9.2
+      },
+      {
+        "time": "2026-12-29T22:00",
+        "wind_dir": 327,
+        "wind_speed_mph": 8.4
+      },
+      {
+        "time": "2026-12-29T23:00",
+        "wind_dir": 316,
+        "wind_speed_mph": 7.6
+      },
+      {
+        "time": "2026-12-30T00:00",
+        "wind_dir": 317,
+        "wind_speed_mph": 7.1
       }
     ],
     "forecast_outlook": {
